@@ -1,0 +1,13 @@
+<!-- res/xml/file_paths.xml -->
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-files-path
+        name="photospheres"
+        path="PhotoSpheres/" />
+    <external-files-path
+        name="temp"
+        path="temp/" />
+    <external-files-path
+        name="photosphere_temp"
+        path="photosphere_temp/" />
+</paths>

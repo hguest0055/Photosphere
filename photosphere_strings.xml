@@ -1,0 +1,18 @@
+<!-- res/values/strings.xml -->
+<resources>
+    <string name="app_name">Photo Sphere Camera</string>
+    <string name="camera_permission_required">Camera permission is required to capture photo spheres</string>
+    <string name="storage_permission_required">Storage permission is required to save photo spheres</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="start_capture">Start Capture</string>
+    <string name="stop_capture">Stop Capture</string>
+    <string name="capture_next">Capture Next</string>
+    <string name="complete_sphere">Complete Sphere</string>
+    <string name="processing">Processing Photo Sphere...</string>
+    <string name="images_captured">Images: %1$d / %2$d</string>
+    <string name="photosphere_saved">Photo Sphere saved successfully!</string>
+    <string name="photosphere_save_failed">Failed to save Photo Sphere</string>
+    <string name="processing_failed">Failed to process Photo Sphere</string>
+    <string name="guide_text">Slowly rotate around to capture all angles. Keep the device steady and ensure overlap between shots.</string>
+    <string name="orientation_guide">Follow the red dot to capture the next position</string>
+</resources>
